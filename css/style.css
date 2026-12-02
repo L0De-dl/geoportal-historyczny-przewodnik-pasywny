@@ -286,6 +286,7 @@ body {
 
 #odtwarzacz-wideo {
   display: block;
+  margin: 0 auto;
   max-width: calc(92vw - 32px);
   max-height: calc(90vh - 68px);
   width: auto;
