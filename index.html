@@ -15,10 +15,15 @@
 
   <div id="map"></div>
 
-  <div class="panel-boczny">
+<div class="panel-boczny">
     <div class="panel-header">
-      <span>Eksploruj Gołańcz</span>
-      <button id="btn-wideo" type="button" aria-label="Otwórz wideo" title="Otwórz wideo">?</button>
+      <div class="przewodnik-wideo-info">
+        <span class="przewodnik-etykieta">Przewodnik wideo</span>
+        <span class="przewodnik-opis">Instrukcja obsługi mapy i warstw</span>
+      </div>
+      <button id="btn-wideo" type="button" class="btn-przewodnik-wideo" aria-label="Otwórz przewodnik wideo" title="Otwórz przewodnik wideo">
+        ▶️ Obejrzyj
+      </button>
     </div>
     <div class="sekcja-panelu suwak-kontener">
       <h3>Wybór podkładu mapowego</h3>
@@ -71,9 +76,8 @@
   <script src="https://unpkg.com/leaflet-draw/dist/leaflet.draw.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
   <script src="js/script.js"></script>
-  <dialog id="okno-wideo" class="okno-wideo" aria-labelledby="tytul-wideo">
+<dialog id="okno-wideo" class="okno-wideo" aria-label="Przewodnik wideo">
     <div class="okno-wideo-naglowek">
-      <h2 id="tytul-wideo">Wideo</h2>
       <button id="btn-zamknij-wideo" type="button" aria-label="Zamknij wideo">×</button>
     </div>
     <video id="odtwarzacz-wideo" controls preload="metadata">
