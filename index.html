@@ -85,7 +85,7 @@
       <p>Wideo zostanie dodane do filmu.</p>
     </video>
   </dialog>
-  <script>
+<script>
     const przyciskWideo = document.getElementById('btn-wideo');
     const oknoWideo = document.getElementById('okno-wideo');
     const przyciskZamknijWideo = document.getElementById('btn-zamknij-wideo');
@@ -93,6 +93,10 @@
 
     przyciskWideo.addEventListener('click', function () {
       oknoWideo.showModal();
+      odtwarzaczWideo.currentTime = 0;
+      odtwarzaczWideo.play().catch(function () {
+        // Przeglądarka może zablokować autoodtwarzanie z dźwiękiem – użytkownik może kliknąć Play
+      });
     });
 
     przyciskZamknijWideo.addEventListener('click', function () {
